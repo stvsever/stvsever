@@ -1,99 +1,131 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 421" role="img" aria-label="Terminal. whoami: Stijn Van Severen, doctoral researcher in AI and cognitive sovereignty, Ghent University. Next token after &#x27;my agency is&#x27;: mine 1.00, for sale 0.00, struck out. Then a motto in binary code.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 456" role="img" aria-label="Terminal. whoami: Stijn Van Severen, doctoral researcher in AI and cognitive sovereignty, Ghent University. My agency is: mine 1.00, for sale 0.00, struck out. Then a motto in binary code.">
 <style>
 text { font: 14px ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; white-space: pre; fill: #c9d3df }
-.n { font-size: 24px; font-weight: 700; fill: #fff } .r { font-size: 15.5px } .p, .b1 { fill: #7ee787 } .c { fill: #fff } .d { fill: #7d899a } .b0 { fill: #4a5564 } .a { fill: #3be7ff; font-weight: 700 }
-.type { fill: #0b0f15; transform: translateX(100%); transform-box: fill-box; animation: type 1s both }
+.n { font-size: 24px; font-weight: 700; fill: #fff } .r { font-size: 15.5px } .p, .b1 { fill: #7ee787 } .c { fill: #fff } .d { fill: #7d899a } .q { font-size: 20px; font-weight: 700; fill: #fff } .b0 { fill: #4a5564 } .a { fill: #3be7ff; font-weight: 700 }
 .mine, .sale { transform-box: fill-box; transform-origin: 0 50% }
 .mine { fill: #3be7ff; animation: mine 1.8s cubic-bezier(.6, 0, .2, 1) both } .sale { fill: #7d899a; transform: scaleX(0); animation: sale 1.8s cubic-bezier(.6, 0, .2, 1) both }
 .strike { fill: #ff7b72; transform-box: fill-box; transform-origin: 0 50%; animation: strike .35s both }
 .cur { fill: #7ee787; animation: blink 1.1s steps(1) infinite } .in { animation: in .01s both }
-@keyframes type { from { transform: scaleX(1) } to { transform: translateX(100%) } } @keyframes in { from { opacity: 0 } }
+@keyframes in { from { opacity: 0 } }
 @keyframes mine { 0% { transform: scaleX(0) } 35%, 55% { transform: scaleX(.5) } 100% { transform: scaleX(1) } }
 @keyframes sale { 0% { transform: scaleX(0) } 35%, 55% { transform: scaleX(.5) } 100% { transform: scaleX(0) } }
 @keyframes strike { from { transform: scaleX(0) } } @keyframes blink { 50% { opacity: 0 } }
-@media (prefers-reduced-motion: reduce) { .in, .mine, .sale, .strike, .cur, .type { animation: none } .type { display: none } }
+@media (prefers-reduced-motion: reduce) { .in, .mine, .sale, .strike, .cur { animation: none } }
 </style>
-<defs><clipPath id="k"><rect width="800" height="421" rx="10"/></clipPath></defs>
-<g clip-path="url(#k)"><rect width="800" height="421" fill="#0b0f15"/>
+<defs><clipPath id="k"><rect width="800" height="456" rx="10"/></clipPath></defs>
+<g clip-path="url(#k)"><rect width="800" height="456" fill="#0b0f15"/>
 <text x="28.0" y="42" class="p in" style="animation-delay:0.30s">$</text>
-<text x="44.9" y="42" class="c" textLength="50.6">whoami</text>
-<rect class="type" x="43.9" y="27" width="56.6" height="21" style="animation-duration:0.21s;animation-delay:0.30s;animation-timing-function:steps(6)"/>
+<text x="44.9" y="42" class="c in" style="animation-delay:0.30s">w</text>
+<text x="53.3" y="42" class="c in" style="animation-delay:0.33s">h</text>
+<text x="61.7" y="42" class="c in" style="animation-delay:0.37s">o</text>
+<text x="70.2" y="42" class="c in" style="animation-delay:0.41s">a</text>
+<text x="78.6" y="42" class="c in" style="animation-delay:0.44s">m</text>
+<text x="87.0" y="42" class="c in" style="animation-delay:0.47s">i</text>
 <text x="28.0" y="70" class="n in" style="animation-delay:0.76s">Stijn Van Severen</text>
 <text x="28.0" y="95" class="r in" style="animation-delay:0.91s">Doctoral researcher in AI and cognitive sovereignty, Ghent University</text>
 <text x="28.0" y="139" class="p in" style="animation-delay:1.56s">$</text>
-<text x="44.9" y="139" class="c" textLength="295.1">python -m next_token &quot;my agency is&quot;</text>
-<rect class="type" x="43.9" y="124" width="301.1" height="21" style="animation-duration:1.23s;animation-delay:1.56s;animation-timing-function:steps(35)"/>
-<text x="28.0" y="167" class="a in" style="animation-delay:3.04s">mine</text>
-<rect class="mine" x="112.3" y="155" width="560" height="15" rx="2" style="animation-delay:3.04s"/>
-<text x="684.3" y="167" class="a in" style="animation-delay:4.74s">1.00</text>
-<text x="28.0" y="194" class="d in" style="animation-delay:3.04s">for sale</text>
-<rect class="sale" x="112.3" y="182" width="560" height="15" rx="2" style="animation-delay:3.04s"/>
-<rect class="strike" x="25" y="188" width="73.4" height="2" style="animation-delay:4.74s"/>
-<text x="118.3" y="194" class="d in" style="animation-delay:4.74s">0.00</text>
-<text x="28.0" y="238" class="p in" style="animation-delay:5.33s">$</text>
-<text x="44.9" y="238" class="c" textLength="118.0">cat motto.bits</text>
-<rect class="type" x="43.9" y="223" width="124.0" height="21" style="animation-duration:0.49s;animation-delay:5.33s;animation-timing-function:steps(14)"/>
-<g class="in" style="animation-delay:6.08s">
-<text x="28.0" y="265" textLength="67.4"><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan></text>
-<text x="102.6" y="265" textLength="67.4"><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan></text>
-<text x="177.2" y="265" textLength="67.4"><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan></text>
-<text x="251.8" y="265" textLength="67.4"><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan></text>
-<text x="326.4" y="265" textLength="67.4"><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan></text>
-<text x="401.0" y="265" textLength="67.4"><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan></text>
-<text x="475.6" y="265" textLength="67.4"><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan></text>
-<text x="550.2" y="265" textLength="67.4"><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan></text>
-<text x="624.8" y="265" textLength="67.4"><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan></text>
-<text x="699.4" y="265" textLength="67.4"><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan></text>
+<text x="44.9" y="139" class="c in" style="animation-delay:1.56s">p</text>
+<text x="53.3" y="139" class="c in" style="animation-delay:1.59s">y</text>
+<text x="61.7" y="139" class="c in" style="animation-delay:1.63s">t</text>
+<text x="70.2" y="139" class="c in" style="animation-delay:1.67s">h</text>
+<text x="78.6" y="139" class="c in" style="animation-delay:1.70s">o</text>
+<text x="87.0" y="139" class="c in" style="animation-delay:1.74s">n</text>
+<text x="103.9" y="139" class="c in" style="animation-delay:1.81s">n</text>
+<text x="112.3" y="139" class="c in" style="animation-delay:1.84s">e</text>
+<text x="120.7" y="139" class="c in" style="animation-delay:1.88s">x</text>
+<text x="129.2" y="139" class="c in" style="animation-delay:1.91s">t</text>
+<text x="137.6" y="139" class="c in" style="animation-delay:1.95s">_</text>
+<text x="146.0" y="139" class="c in" style="animation-delay:1.98s">t</text>
+<text x="154.4" y="139" class="c in" style="animation-delay:2.02s">o</text>
+<text x="162.9" y="139" class="c in" style="animation-delay:2.05s">k</text>
+<text x="171.3" y="139" class="c in" style="animation-delay:2.08s">e</text>
+<text x="179.7" y="139" class="c in" style="animation-delay:2.12s">n</text>
+<text x="188.2" y="139" class="c in" style="animation-delay:2.16s">.</text>
+<text x="196.6" y="139" class="c in" style="animation-delay:2.19s">p</text>
+<text x="205.0" y="139" class="c in" style="animation-delay:2.23s">y</text>
+<text x="28.0" y="171" class="q in" style="animation-delay:2.51s">my agency is</text>
+<text x="28.0" y="202" class="a in" style="animation-delay:3.01s">mine</text>
+<rect class="mine" x="112.3" y="190" width="560" height="15" rx="2" style="animation-delay:3.01s"/>
+<text x="684.3" y="202" class="a in" style="animation-delay:4.71s">1.00</text>
+<text x="28.0" y="229" class="d in" style="animation-delay:3.01s">for sale</text>
+<rect class="sale" x="112.3" y="217" width="560" height="15" rx="2" style="animation-delay:3.01s"/>
+<rect class="strike" x="25" y="223" width="73.4" height="2" style="animation-delay:4.71s"/>
+<text x="118.3" y="229" class="d in" style="animation-delay:4.71s">0.00</text>
+<text x="28.0" y="273" class="p in" style="animation-delay:5.31s">$</text>
+<text x="44.9" y="273" class="c in" style="animation-delay:5.31s">c</text>
+<text x="53.3" y="273" class="c in" style="animation-delay:5.35s">a</text>
+<text x="61.7" y="273" class="c in" style="animation-delay:5.38s">t</text>
+<text x="78.6" y="273" class="c in" style="animation-delay:5.45s">m</text>
+<text x="87.0" y="273" class="c in" style="animation-delay:5.49s">o</text>
+<text x="95.4" y="273" class="c in" style="animation-delay:5.52s">t</text>
+<text x="103.9" y="273" class="c in" style="animation-delay:5.56s">t</text>
+<text x="112.3" y="273" class="c in" style="animation-delay:5.59s">o</text>
+<text x="120.7" y="273" class="c in" style="animation-delay:5.63s">.</text>
+<text x="129.2" y="273" class="c in" style="animation-delay:5.66s">b</text>
+<text x="137.6" y="273" class="c in" style="animation-delay:5.70s">i</text>
+<text x="146.0" y="273" class="c in" style="animation-delay:5.73s">t</text>
+<text x="154.4" y="273" class="c in" style="animation-delay:5.77s">s</text>
+<g class="in" style="animation-delay:6.05s">
+<text x="28.0" y="300" textLength="67.4"><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan></text>
+<text x="102.6" y="300" textLength="67.4"><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan></text>
+<text x="177.2" y="300" textLength="67.4"><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan></text>
+<text x="251.8" y="300" textLength="67.4"><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan></text>
+<text x="326.4" y="300" textLength="67.4"><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan></text>
+<text x="401.0" y="300" textLength="67.4"><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan></text>
+<text x="475.6" y="300" textLength="67.4"><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan></text>
+<text x="550.2" y="300" textLength="67.4"><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan></text>
+<text x="624.8" y="300" textLength="67.4"><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan></text>
+<text x="699.4" y="300" textLength="67.4"><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan></text>
 </g>
-<g class="in" style="animation-delay:6.24s">
-<text x="28.0" y="287" textLength="67.4"><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan></text>
-<text x="102.6" y="287" textLength="67.4"><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan></text>
-<text x="177.2" y="287" textLength="67.4"><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan></text>
-<text x="251.8" y="287" textLength="67.4"><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan></text>
-<text x="326.4" y="287" textLength="67.4"><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan></text>
-<text x="401.0" y="287" textLength="67.4"><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan></text>
-<text x="475.6" y="287" textLength="67.4"><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan></text>
-<text x="550.2" y="287" textLength="67.4"><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan></text>
-<text x="624.8" y="287" textLength="67.4"><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan></text>
-<text x="699.4" y="287" textLength="67.4"><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan></text>
+<g class="in" style="animation-delay:6.21s">
+<text x="28.0" y="322" textLength="67.4"><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan></text>
+<text x="102.6" y="322" textLength="67.4"><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan></text>
+<text x="177.2" y="322" textLength="67.4"><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan></text>
+<text x="251.8" y="322" textLength="67.4"><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan></text>
+<text x="326.4" y="322" textLength="67.4"><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan></text>
+<text x="401.0" y="322" textLength="67.4"><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan></text>
+<text x="475.6" y="322" textLength="67.4"><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan></text>
+<text x="550.2" y="322" textLength="67.4"><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan></text>
+<text x="624.8" y="322" textLength="67.4"><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan></text>
+<text x="699.4" y="322" textLength="67.4"><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan></text>
 </g>
-<g class="in" style="animation-delay:6.40s">
-<text x="28.0" y="309" textLength="67.4"><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan></text>
-<text x="102.6" y="309" textLength="67.4"><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan></text>
-<text x="177.2" y="309" textLength="67.4"><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan></text>
-<text x="251.8" y="309" textLength="67.4"><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan></text>
-<text x="326.4" y="309" textLength="67.4"><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan></text>
-<text x="401.0" y="309" textLength="67.4"><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan></text>
-<text x="475.6" y="309" textLength="67.4"><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan></text>
-<text x="550.2" y="309" textLength="67.4"><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan></text>
-<text x="624.8" y="309" textLength="67.4"><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan></text>
-<text x="699.4" y="309" textLength="67.4"><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan></text>
+<g class="in" style="animation-delay:6.37s">
+<text x="28.0" y="344" textLength="67.4"><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan></text>
+<text x="102.6" y="344" textLength="67.4"><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan></text>
+<text x="177.2" y="344" textLength="67.4"><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan></text>
+<text x="251.8" y="344" textLength="67.4"><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan></text>
+<text x="326.4" y="344" textLength="67.4"><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan></text>
+<text x="401.0" y="344" textLength="67.4"><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan></text>
+<text x="475.6" y="344" textLength="67.4"><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan></text>
+<text x="550.2" y="344" textLength="67.4"><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan></text>
+<text x="624.8" y="344" textLength="67.4"><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan></text>
+<text x="699.4" y="344" textLength="67.4"><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan></text>
 </g>
-<g class="in" style="animation-delay:6.56s">
-<text x="28.0" y="331" textLength="67.4"><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan></text>
-<text x="102.6" y="331" textLength="67.4"><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan></text>
-<text x="177.2" y="331" textLength="67.4"><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan></text>
-<text x="251.8" y="331" textLength="67.4"><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan></text>
-<text x="326.4" y="331" textLength="67.4"><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan></text>
-<text x="401.0" y="331" textLength="67.4"><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan></text>
-<text x="475.6" y="331" textLength="67.4"><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan></text>
-<text x="550.2" y="331" textLength="67.4"><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan></text>
-<text x="624.8" y="331" textLength="67.4"><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan></text>
-<text x="699.4" y="331" textLength="67.4"><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan></text>
+<g class="in" style="animation-delay:6.53s">
+<text x="28.0" y="366" textLength="67.4"><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan></text>
+<text x="102.6" y="366" textLength="67.4"><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan></text>
+<text x="177.2" y="366" textLength="67.4"><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan></text>
+<text x="251.8" y="366" textLength="67.4"><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan></text>
+<text x="326.4" y="366" textLength="67.4"><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan></text>
+<text x="401.0" y="366" textLength="67.4"><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan></text>
+<text x="475.6" y="366" textLength="67.4"><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan></text>
+<text x="550.2" y="366" textLength="67.4"><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan></text>
+<text x="624.8" y="366" textLength="67.4"><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan></text>
+<text x="699.4" y="366" textLength="67.4"><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan></text>
 </g>
-<g class="in" style="animation-delay:6.72s">
-<text x="28.0" y="353" textLength="67.4"><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan></text>
-<text x="102.6" y="353" textLength="67.4"><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan></text>
-<text x="177.2" y="353" textLength="67.4"><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan></text>
-<text x="251.8" y="353" textLength="67.4"><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan></text>
-<text x="326.4" y="353" textLength="67.4"><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan></text>
-<text x="401.0" y="353" textLength="67.4"><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan></text>
-<text x="475.6" y="353" textLength="67.4"><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan></text>
-<text x="550.2" y="353" textLength="67.4"><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan></text>
-<text x="624.8" y="353" textLength="67.4"><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan></text>
-<text x="699.4" y="353" textLength="67.4"><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan></text>
+<g class="in" style="animation-delay:6.69s">
+<text x="28.0" y="388" textLength="67.4"><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan></text>
+<text x="102.6" y="388" textLength="67.4"><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan></text>
+<text x="177.2" y="388" textLength="67.4"><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan></text>
+<text x="251.8" y="388" textLength="67.4"><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan></text>
+<text x="326.4" y="388" textLength="67.4"><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan></text>
+<text x="401.0" y="388" textLength="67.4"><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan></text>
+<text x="475.6" y="388" textLength="67.4"><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan></text>
+<text x="550.2" y="388" textLength="67.4"><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan></text>
+<text x="624.8" y="388" textLength="67.4"><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan></text>
+<text x="699.4" y="388" textLength="67.4"><tspan class="b0">0</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan></text>
 </g>
-<text x="28.0" y="395" class="p in" style="animation-delay:7.18s">$</text>
-<g class="in" style="animation-delay:7.18s"><rect class="cur" x="44.9" y="382" width="9" height="17"/></g>
-</g><rect x=".5" y=".5" width="799" height="420" rx="10" fill="none" stroke="#263041"/>
+<text x="28.0" y="430" class="p in" style="animation-delay:7.15s">$</text>
+<g class="in" style="animation-delay:7.15s"><rect class="cur" x="44.9" y="417" width="9" height="17"/></g>
+</g><rect x=".5" y=".5" width="799" height="455" rx="10" fill="none" stroke="#263041"/>
 </svg>
