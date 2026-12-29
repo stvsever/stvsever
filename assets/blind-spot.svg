@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 286" role="img" aria-label="Blind spot test: a cross on the left and a black dot on the right, over horizontal lines">
+  <defs><pattern id="l" width="880" height="22" patternUnits="userSpaceOnUse"><path d="M0 11H880" stroke="#0b0b0b" stroke-width="2"/></pattern></defs>
+  <rect width="880" height="286" fill="#bcbcbc"/>
+  <rect width="880" height="286" fill="url(#l)"/>
+  <rect x="48" y="103" width="64" height="64" fill="#bcbcbc"/>
+  <path d="M80 116v38M61 135h38" stroke="#0b0b0b" stroke-width="7"/>
+  <circle cx="700" cy="153" r="82" fill="#0b0b0b"/>
+</svg>
